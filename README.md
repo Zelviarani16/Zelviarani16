@@ -21,7 +21,7 @@ I like turning ideas into working products, from designing clean APIs and well-s
 ![Databases](https://skillicons.dev/icons?perline=9&i=postgres,mysql,supabase)
 
 **Tools**<br>
-![Tools](https://skillicons.dev/icons?perline=9&i=vscode,postman,figma,git,github) <img src="https://raw.githubusercontent.com/Zelviarani16/Zelviarani16/main/bruno.svg" height="48" /> ![Tools](https://skillicons.dev/icons?perline=9&i=vscode,postman,figma,git,github,docker) <img src="https://raw.githubusercontent.com/Zelviarani16/Zelviarani16/main/bruno.svg" height="48" />
+![Tools](https://skillicons.dev/icons?perline=9&i=vscode,postman,figma,git,github,docker) <img src="https://raw.githubusercontent.com/Zelviarani16/Zelviarani16/main/bruno.svg" height="48" />
 
 ## GitHub Stats
 
