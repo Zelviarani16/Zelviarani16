@@ -6,7 +6,7 @@
 
 Hi! I'm Zelvia, a D4 Informatics Engineering student at the Faculty of Vocational Studies, Universitas Airlangga, Surabaya. I enjoy building web applications, from designing APIs and databases to shaping the interfaces people actually use.
 
-I mostly work with Go, Laravel, and React/Next.js, using PostgreSQL and MySQL for data. Right now, I'm also exploring machine learning.
+I like turning ideas into working products, from designing clean APIs and well-structured databases to building user-friendly interfaces. My main tools are Go, Laravel, and React/Next.js, backed by PostgreSQL and MySQL. I'm currently deepening my knowledge of machine learning too.
 
 ## Socials
 
